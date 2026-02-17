@@ -1,0 +1,256 @@
+body {
+    font-family: Arial, sans-serif;
+    
+    margin: 0;
+    padding: 20px 0; /* Ajoute un peu d'espace autour de la page */
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .logo img {
+    height: 50px;
+
+  }
+
+  nav {
+    flex-grow: 1;
+    margin-left: 20px;
+  }
+
+  .menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+  }
+
+  .menu > li {
+    position: relative;
+    margin-right: 20px;
+  }
+
+  .menu a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 15px;
+  }
+
+  .menu a:hover {
+    background-color: #ddd;
+    border-radius: 5px;
+  }
+
+  .submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    display: none;
+    padding: 10px 0;
+    z-index: 10;
+
+  }
+
+  .submenu li {
+    margin: 0;
+
+  }
+
+  .submenu a {
+    padding: 10px 20px;
+    display: block;
+  }
+
+  .dropdown:hover .submenu {
+    display: block;
+  }
+  .user-menu {
+    display: flex;
+    align-items: center;
+  }
+
+  .user-menu a {
+    margin-right: 10px;
+    margin-left: 10px;
+    text-decoration: none;
+    color: black;
+  }
+
+  .user-menu img {
+    height: 30px;
+  }
+
+a{
+  font-size: 1.3em;
+  padding: 10px;
+}
+.baniere-section {
+    position: relative;
+    text-align: center;
+  }
+
+  .baniere-section img {
+    width: 100%;
+    height: auto;
+  }
+
+
+
+.encadre {
+    width: 1205px;
+    height: 396.53px;
+    border-radius: 30px;
+    border: 1px solid #ddd;
+    box-shadow: 0px 4px 8px rgba(0, 0, 10, 10);
+    display: flex;
+    position: relative;
+    background-color: #fff;
+    overflow: hidden;
+    margin-bottom: 20px; /* Ajoute l'espace de 20px entre chaque encadré */
+}
+
+.image {
+    margin-left: 30px;
+    width: 450px;
+    height: 360px;
+    position: absolute;
+    top: 8px;
+    object-fit: contain;
+}
+
+.titre {
+    position: absolute;
+    top: 53px;
+    left: 483px;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    color: #000;
+}
+
+.description {
+    position: absolute;
+    top: 121px;
+    left: 483px;
+    width: 587px;
+    font-size: 16px;
+    color: #555;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.nombre-dispo {
+    position: absolute;
+    top: 301px;
+    left: 1000px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nombre-dispo select {
+    width: 60px;
+    height: 30px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.moins {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background-color: #000;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ajout {
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.ajout .plus {
+    width: 60px;
+    height: 60px;
+    border: none;
+    background-color: #000;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal-ajout {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pagination a, .pagination span {
+  margin: 0 5px;
+  padding: 10px;
+  cursor: pointer;
+  background-color: #f1f1f1;
+  border: 1px solid #ccc;
+  text-decoration: none;
+  color: black;
+}
+
+.pagination a:hover, .pagination span:hover {
+  background-color: #ddd;
+}
+
+.pagination .active {
+  background-color: #4CAF50;
+  color: white;
+}
+.menu-item {
+  display: flex; /* Place les éléments (image + texte) côte à côte */
+  align-items: center; /* Aligne l'image et le texte verticalement */
+  text-decoration: none; /* Supprime le soulignement par défaut des liens */
+  color: #000; /* Définit la couleur du texte */
+  gap: 10px; /* Ajoute de l'espace entre l'image et le texte */
+  margin-bottom: 10px; /* Ajoute de l'espacement entre les liens */
+}
+
+.menu-item img {
+  width: 40px; /* Taille de l'image */
+  height: 40px; /* Taille de l'image */
+  object-fit: contain; /* Conserve les proportions de l'image */
+}
+

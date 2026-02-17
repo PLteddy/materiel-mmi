@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservation MMI</title>
+  <link rel="stylesheet" href="materiels.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="page2.html"><img src="img/iut.png" alt="Logo IUT"></a>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li class="dropdown">
+          <a href="#">Vidéo</a>
+          <ul class="submenu">
+            <li><a href="cameras_embarquees.html">Caméras embarquées</a></li>
+            <li><a href="cameras.php">Caméras</a></li>
+            <li><a href="#">Moniteur Vidéo</a></li>
+            <li><a href="#">Objectifs Vidéo</a></li>
+            <li><a href="#">Appareil Photo</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Son</a>
+          <ul class="submenu">
+            <li><a href="#">Micros</a></li>
+            <li><a href="#">Enregistreurs son</a></li>
+            <li><a href="#">Perches</a></li>
+            <li><a href="#">Casques</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Éclairages</a>
+          <ul class="submenu">
+            <li><a href="#">Pack panneaux LED</a></li>
+            <li><a href="#">Pack mandarines</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Connectiques</a>
+        </li>
+        <li class="dropdown">
+          <a href="#">Cadrages</a>
+          <ul class="submenu">
+            <li><a href="#">Trépieds</a></li>
+            <li><a href="#">Stabilisateurs</a></li>
+            <li><a href="#">Slider</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Ordinateurs</a>
+        </li>
+        <li class="dropdown">
+          <a href="#">Studios</a>
+        </li>
+      </ul>
+      
+    </nav>
+    <div class="user-menu">
+      <a href="">Profil</a>
+      <img src="img/profil.png" alt="Votre photo de profil">
+      <a href="">Panier</a>
+      <img src="img/panier.png" alt="Votre Panier">
+    </div>
+    
+  </header>
+  <section class="materiel-section">
+    <div class="materiel-div">
+        <img class="materiel-image" src="https://m.media-amazon.com/images/I/51wQI9sRXdL._AC_UF1000,1000_QL80_.jpg" alt="">
+        
+        <div class="texte-div">
+            <h1>Sony PXW-Z150 + 2 Batteries</h1>
+            <p>
+                Le modèle PXW-Z150 de Sony est capable de s'adapter à tout scénario de tournage. 
+                C'est une caméra professionnelle compacte qui propose une superbe qualité d'image 4K, 
+                des ralentis en Full HD HFR (High Frame Rate) à 120 ips et des fonctions avancées de mise 
+                en réseau pour la diffusion en direct et un workflow sans fil. Points forts : Résolution 4K QFHD (3840x2160) 
+                Ralentis à 120 ips en Full HD Codec avancé XAVC Long GOP à 100 Mbit/s
+
+            </p>
+        </div>
+        <!-- Formulaire d'ajout au panier -->
+        <form action="reserver.php" method="post" class="reservation-form">
+          <h3>Réserver ce matériel</h3>
+          
+          <label for="start-date">Date de début :</label>
+          <input type="date" id="start-date" name="start_date" required>
+      
+          <label for="end-date">Date de fin :</label>
+          <input type="date" id="end-date" name="end_date" required>
+      
+          <button type="submit">Ajouter au panier</button>
+      </form>      
+    </div>
+    <div class="materiel-bas-div">
+        <div class="caracteristique-div">
+            <h2>Caractéristiques</h2>
+            <p>
+                Caméscope de poing au format 4K <br>
+                Codex XAVC Long (AVCHD, MPEGHD422 disponibles) <br>
+                Capteur 1'' CMSO Exmor-RS stacked <br>
+                Mode full HD ralenti 120 fps <br>
+                Viseur OLED 1,4M de points <br>
+                Wifi (pilotage, straeming, FTP) <br>
+                Connectique SG-SDI <br>
+                2 connecteurs XLR
+            </p>   
+        </div>
+
+        
+    
+    </div>
+    
+    
+
+
+
+  </section>
+  
+</body>
+</html>

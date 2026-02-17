@@ -1,0 +1,80 @@
+body{
+    margin: 0%;
+    font-family: Arial, sans-serif;
+  }
+  .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Colonnes flexibles */
+  
+    }
+  
+  .grid-item{
+    width: 100%; /* Prend toute la largeur disponible */
+    max-width: 2120px; /* Limite à 1920px pour les écrans larges */
+    aspect-ratio: 1920 / 527; /* Définit le ratio d'aspect pour garder la proportion */
+    overflow: hidden; /* Cache tout débordement */
+  }
+  
+  /* Style de l'image pour qu'elle reste responsive */
+  .grid-item img {
+      width: 100%; /* Prend toute la largeur de la colonne */
+      height: auto; /* Garde les proportions */
+  
+    }
+  #form-title{
+    padding-left: clamp(16px, 2vw, 32px);
+    padding-bottom: 1em ;
+    display: inline-block; /* Nécessaire pour le positionnement du ::after */
+    position: relative; /* Permet de positionner le pseudo-élément */
+    font-size: 2rem; /* Taille du texte du titre */
+    font-weight: bold; /* Optionnel : style gras */
+  }
+  #form-title::after {
+    content: ""; /* Nécessaire pour afficher le pseudo-élément */
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50%; /* Longueur du soulignement, ajustable */
+    height: 0.01em; /* Épaisseur de la ligne */
+    background-color: #1c1a1a; /* Couleur de la ligne */
+  }
+  
+  .wrapper-div {
+    width: 100%;
+    margin-right: 30px;
+    font-size: 1.5em;
+    margin-right: 100px;
+   
+  
+  }
+  .container-section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    max-width: 400px; /* Limite la largeur du formulaire pour le rendre plus compact */
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+  
+    margin: auto;
+  }
+  button{
+  
+    background-color: #007BFF;
+    border-color: #52b2d2;
+    color: white;
+    padding: 0px 15px;
+    
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.5em;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  button:hover{
+    background-color: #0056b3;
+    opacity: 80%;
+  }
+  input{
+    font-size: 1em;
+  }

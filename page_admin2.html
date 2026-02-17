@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page admin 2</title>
+  <link rel="stylesheet" href="page_admin2.css">
+</head>
+<body>
+    <!-- Exemple d'encadré matériel -->
+    <div class="encadre">
+        <img class="image" src="img/image_camera.png" alt="Sony PXW-Z150">
+        <h2 class="titre">Sony PXW-Z150 + 2 Batteries</h2>
+        <p class="description">
+            Le modèle PXW-Z150 de Sony est capable de s'adapter à tout scénario de tournage. C’est une caméra professionnelle compacte qui propose une superbe qualité d'image 4K, des ralentis en Full HD HFR (High Frame Rate) à 120 ips et des fonctions avancées de mise en réseau...
+        </p>
+        <div class="nombre-dispo">
+            <span>nombre dispo:</span>
+            <select>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+            </select>
+        </div>
+        <button class="moins" data-id="1">-</button>
+    </div>
+
+    <!-- Bouton Plus -->
+    <div class="ajout">
+        <button class="plus">+</button>
+    </div>
+
+    <!-- Modal pour ajouter un matériel -->
+    <div id="modal-ajout" style="display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; padding: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+        <h2>Ajouter un matériel</h2>
+        <form id="form-ajout">
+            <label for="categorie">Catégorie :</label>
+            <input type="number" id="categorie" name="categorie" required><br><br>
+
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" required><br><br>
+
+            <label for="description">Description :</label>
+            <textarea id="description" name="description" required></textarea><br><br>
+
+            <label for="statut">Statut :</label>
+            <select id="statut" name="statut" required>
+                <option value="Disponible">Disponible</option>
+                <option value="Indisponible">Indisponible</option>
+            </select><br><br>
+
+            <label for="photos">Photo (URL) :</label>
+            <input type="text" id="photos" name="photos" required><br><br>
+
+            <button type="submit">Ajouter</button>
+            <button type="button" id="fermer-modal">Annuler</button>
+        </form>
+    </div>
+
+    <script>
+        // Bouton pour ouvrir le modal
+        document.querySelector('.plus').addEventListener('click', function() {
+            document.getElementById('modal-ajout').style.display = 'block';
+        });
+
+        // Bouton pour fermer le modal
+        document.getElementById('fermer-modal').addEventListener('click', function() {
+            document.getElementById('modal-ajout').style.display = 'none';
+        });
+
+        // Gestion de l'envoi du formulaire
+        document.getElementById('form-ajout').addEventListener('submit', function(event) {
+            event.preventDefault(); // Empêche le rechargement de la page
+
+            // Récupère les données du formulaire
+            const data = {
+                action: 'ajouter',
+                categorie: document.getElementById('categorie').value,
+                nom: document.getElementById('nom').value,
+                description: document.getElementById('description').value,
+                statut: document.getElementById('statut').value,
+                photos: document.getElementById('photos').value
+            };
+
+            // Envoie des données au serveur
+            fetch('gestion_materiel.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                },
+                body: new URLSearchParams(data)
+            })
+            .then(response => response.json()) // Attend une réponse JSON du serveur
+            .then(result => {
+                if (result.success) {
+                    alert('Matériel ajouté avec succès !');
+                    
+                    // Ajouter dynamiquement le matériel à la page
+                    ajouterMaterielSurPage(result.nouveauMateriel);
+                    
+                    document.getElementById('modal-ajout').style.display = 'none'; // Ferme le modal
+                } else {
+                    alert('Erreur : ' + result.message);
+                }
+            })
+            .catch(error => console.error('Erreur:', error));
+        });
+
+        // Fonction pour ajouter dynamiquement un matériel à la page
+        function ajouterMaterielSurPage(materiel) {
+            const div = document.createElement('div');
+            div.className = 'encadre';
+            div.innerHTML = `
+                <img class="image" src="${materiel.photos}" alt="${materiel.nom}">
+                <h2 class="titre">${materiel.nom}</h2>
+                <p class="description">${materiel.description}</p>
+                <div class="nombre-dispo">
+                    <span>nombre dispo:</span>
+                    <select>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                    </select>
+                </div>
+                <button class="moins" data-id="${materiel.id}">-</button>
+            `;
+            document.body.appendChild(div);
+        }
+    </script>
+</body>
+</html>

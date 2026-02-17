@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservation MMI</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+        <a href="page2.html"><img src="img/iut.png" alt="Logo IUT"></a>
+    </div>
+    <nav>
+        <ul class="menu">
+            <li class="dropdown">
+                <a href="#">Vidéo</a>
+                <ul class="submenu">
+                    <li><a href="materiels.php?categorie=2">Caméras embarquées</a></li>
+                    <li><a href="materiels.php?categorie=1">Caméras</a></li>
+                    <li><a href="materiels.php?categorie=4">Moniteur Vidéo</a></li>
+                    <li><a href="materiels.php?categorie=7">Objectifs Vidéo</a></li>
+                    <li><a href="materiels.php?categorie=8">Appareil Photo</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="#">Son</a>
+                <ul class="submenu">
+                    <li><a href="materiels.php?categorie=9">Micros</a></li>
+                    <li><a href="materiels.php?categorie=10">Enregistreurs son</a></li>
+                    <li><a href="materiels.php?categorie=11">Perches</a></li>
+                    <li><a href="materiels.php?categorie=12">Casques</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="#">Éclairages</a>
+                <ul class="submenu">
+                    <li><a href="materiels.php?categorie=13">Pack panneaux LED</a></li>
+                    <li><a href="materiels.php?categorie=14">Pack mandarines</a></li>
+                </ul>
+            </li>
+            <li><a href="materiels.php?categorie=3">Connectiques</a></li>
+            <li class="dropdown">
+                <a href="#">Cadrages</a>
+                <ul class="submenu">
+                    <li><a href="materiels.php?categorie=15">Trépieds</a></li>
+                    <li><a href="materiels.php?categorie=16">Stabilisateurs</a></li>
+                    <li><a href="materiels.php?categorie=17">Slider</a></li>
+                </ul>
+            </li>
+            <li><a href="materiels.php?categorie=5">Ordinateurs</a></li>
+            <li><a href="materiels.php?categorie=6">Studios</a></li>
+        </ul>
+    </nav>
+    <div class="user-menu">
+        <a href="gestion_materiel.php" class="menu-item">
+            <img src="img/panier.png" alt="Page principal" class="icone-menu">
+            <span>Panier</span>
+        </a>
+        <a href="inventaire.php" class="menu-item">
+            <img src="img/profil.png" alt="Inventaire" class="icone-menu">
+            <span>Profil</span>
+        </a>
+    </div>
+</header>
+  <h1>Caméras embarquées</h1>
+
+  <!-- Exemple d'encadré matériel -->
+  <section class="body-section">
+    <div class="encadre">
+      <img class="image" src="img/image_camera.png" alt="Sony PXW-Z150">
+      <h2 class="titre">Sony PXW-Z150 + 2 Batteries</h2>
+      <p class="description">
+          Le modèle PXW-Z150 de Sony est capable de s'adapter à tout scénario de tournage. 
+          C'est une caméra professionnelle 
+          compacte qui propose une superbe qualité d'image 4K, 
+          des ralentis en Full HD HFR (High Frame Rate) 
+          à 120 ips et des fonctions avancées de mise en réseau...
+      </p>
+      <div class="suite-div">
+          <a class="voir" href="materiel.html">Voir plus</a>
+      </div>
+    </div>
+  </section>
+  
+</body>
+</html>

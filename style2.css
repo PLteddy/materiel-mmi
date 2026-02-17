@@ -1,0 +1,422 @@
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+  
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+.logo img {
+    height: 60px;
+    margin-right: 20px;
+    margin-left: 20px;
+    
+  }
+  
+nav {
+    flex-grow: 1;
+    margin-left: 20px;
+  }
+  
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+  }
+  
+.menu > li {
+    position: relative;
+    margin-right: 20px;
+  }
+  
+.menu a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 15px;
+  }
+  
+.menu a:hover {
+    background-color: #ddd;
+    border-radius: 5px;
+  }
+  
+.submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    display: none;
+    padding: 10px 0;
+    z-index: 10;
+    
+  }
+  
+.submenu li {
+    margin: 0;
+    
+  }
+  
+.submenu a {
+    padding: 10px 20px;
+    display: block;
+  }
+  
+.dropdown:hover .submenu {
+    display: block;
+  }
+  
+.user-menu {
+    display: flex;
+    align-items: center;
+  }
+  
+.user-menu a {
+    display: flex;
+    align-items: center;
+
+    text-decoration: none;
+    color: black;
+}
+  
+.user-menu img {
+    height: 40px;
+    margin-right: 15px;
+}
+  
+.baniere-section {
+    position: relative;
+    text-align: center;
+  }
+  
+.baniere-section img {
+    width: 100%;
+    height: auto;
+  }
+
+  
+  
+  
+
+  .instructions {
+    padding-top: 10px;
+}
+
+.instructions .container-div {
+    display: flex;
+    padding-left: 50px;
+}
+
+.instructions .container-div .info {
+    height: 25px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.instructions .container-div .info-texte {
+    border: solid 1px black;
+    border-radius: 15px;
+    padding: 10px;
+}
+.instructions .container-div p{
+  font-size: 1.2em;
+}
+  
+.instructions h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    
+  }
+  
+.instructions .steps {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  
+.step {
+    margin: 0 20px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+    display: flex; /* Utilisation de Flexbox */
+    align-items: center; /* Aligne les éléments verticalement */
+    text-align: left; /* Optionnel : aligne le texte à gauche */
+    gap: 10px; /* Espace entre l'image et le texte */
+
+    
+}
+.step img{
+  height: 150px;
+}
+.step p {
+  font-size: 1.3em;
+  font-style: normal;
+}
+
+a{
+  font-size: 1.3em;
+  padding: 10px;
+}
+
+
+
+h1{
+  font-size: 2.5em;
+  margin-left: 50px;
+  margin-top: 50px;
+}
+
+.body-section {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column; /* Permet de disposer les éléments en colonne */
+  align-items: center;
+  margin: 0;
+  margin-top: 50px;
+  padding: 20px 0; /* Ajoute un peu d'espace autour de la page */
+}
+
+.encadre {
+  width: 1205px;
+  height: 396.53px;
+  border-radius: 30px;
+  border: 1px solid #ddd;
+  box-shadow: 0px 4px 8px rgba(0, 0, 10, 10);
+  display: flex;
+  position: relative;
+  background-color: #fff;
+  overflow: hidden;
+  margin-bottom: 20px; /* Ajoute l'espace de 20px entre chaque encadré */
+}
+
+.image {
+  max-width: 543px;
+  max-height: 360px;
+  position: absolute;
+  top: 8px;
+  left: -36px;
+  object-fit: contain;
+  margin-left: 40px;
+}
+
+.titre {
+  position: absolute;
+  top: 53px;
+  left: 483px;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+  color: #000;
+}
+
+.description {
+  position: absolute;
+  top: 121px;
+  left: 483px;
+  width: 587px;
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.suite-div {
+  position: absolute;
+  top: 301px;
+  left: 1000px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.voir{
+  text-decoration: none;
+  border: solid 2px black;
+  border-radius: 20px;
+  color: #000;
+  font-size: 1.5em;
+  padding: 15px;
+  background-color: #007BFF;
+  color: white;
+}
+.voir:hover{
+  background-color: #0056b3;
+  color: white;
+}
+/* Container général */
+.panier-container {
+  font-family: Arial, sans-serif;
+  margin: 20px auto;
+  width: 80%;
+  max-width: 800px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  background-color: white;
+}
+
+/* Titre */
+.panier-container h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+/* Carte d'item */
+.panier-item {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+
+/* Image */
+.item-image {
+  width: 150px;
+  height: auto;
+  margin-right: 20px;
+  border-radius: 5px;
+}
+
+/* Détails de l'article */
+.item-details h3 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+}
+
+.item-details p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+/* Boutons d'action */
+.item-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.delete-button {
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-right: 10px;
+}
+
+.delete-button:hover {
+  background-color: #c0392b;
+}
+
+.item-actions span {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Bouton "Passer Commande" */
+.checkout-button {
+  display: block;
+  margin: 0 auto;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+.checkout-button:hover {
+  background-color: #2980b9;
+}
+.alert {
+  padding: 10px;
+  margin: 15px 0;
+  border: 1px solid;
+  border-radius: 5px;
+}
+.alert-success {
+  color: #155724;
+  background-color: #d4edda;
+  border-color: #c3e6cb;
+}
+.alert-error {
+  color: #721c24;
+  background-color: #f8d7da;
+  border-color: #f5c6cb;
+}
+.container_profil {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.profil {
+  flex: 1;
+}
+
+.profil h2 {
+  margin-bottom: 20px;
+}
+
+.profil p {
+  margin: 5px 0;
+}
+
+.orders_profil {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.current-order, .history {
+  flex: 1;
+}
+
+h3 {
+  margin-bottom: 10px;
+}
+
+.order-card_profil {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 15px;
+  background-color: #fafafa;
+}
+
+.cancel-btn {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.cancel-btn:hover {
+  background-color: #d62839;
+}
+

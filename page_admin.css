@@ -1,0 +1,210 @@
+body{
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+}
+
+
+
+
+.logo img {
+  height: 50px;
+
+}
+
+nav {
+  flex-grow: 1;
+  margin-left: 20px;
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.menu > li {
+  position: relative;
+  margin-right: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  padding: 10px 15px;
+}
+
+.menu a:hover {
+  background-color: #ddd;
+  border-radius: 5px;
+}
+
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  list-style: none;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  display: none;
+  padding: 10px 0;
+  z-index: 10;
+
+}
+
+.submenu li {
+  margin: 0;
+
+}
+
+.submenu a {
+  padding: 10px 20px;
+  display: block;
+}
+
+.dropdown:hover .submenu {
+  display: block;
+}
+
+.user-menu {
+  display: flex;
+  align-items: center;
+}
+
+.user-menu a {
+  margin-right: 10px;
+  margin-left: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.user-menu img {
+  height: 30px;
+}
+a{
+font-size: 1.3em;
+padding: 10px;
+}
+.baniere-section {
+  position: relative;
+  text-align: center;
+}
+
+.baniere-section img {
+  width: 100%;
+  height: auto;
+}
+
+
+/* Conteneur principal */
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 1200px;
+
+}
+
+/* Colonnes */
+.column {
+  flex: 1;
+  padding: 15px;
+  background-color: #fff;
+
+
+}
+
+.column h2 {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+  color: #333;
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+/* Commandes et historique */
+.commande {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  font-size: 1em;
+  color: #555;
+}
+
+.commande:last-child {
+  border-bottom: none;
+}
+
+/* Bouton Supprimer */
+button.delete {
+  background-color: #ff4d4d;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: background-color 0.2s ease;
+}
+
+button.delete:hover {
+  background-color: #e60000;
+}
+
+/* Bouton Vider l'historique */
+button.clear-historique {
+  display: block;
+  margin: 20px auto;
+  background-color: #007BFF;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.2s ease;
+}
+
+button.clear-historique:hover {
+  background-color: #0056b3;
+}
+
+/* Textes */
+span.prenom {
+  font-weight: bold;
+  color: #333;
+}
+
+span.statut {
+  font-style: italic;
+  color: #007BFF;
+}
+
+span.date {
+  font-size: 0.9em;
+}
+.menu-item {
+  display: flex; /* Place les éléments (image + texte) côte à côte */
+  align-items: center; /* Aligne l'image et le texte verticalement */
+  text-decoration: none; /* Supprime le soulignement par défaut des liens */
+  color: #000; /* Définit la couleur du texte */
+  gap: 10px; /* Ajoute de l'espace entre l'image et le texte */
+  margin-bottom: 10px; /* Ajoute de l'espacement entre les liens */
+}
+
+.menu-item img {
+  width: 40px; /* Taille de l'image */
+  height: 40px; /* Taille de l'image */
+  object-fit: contain; /* Conserve les proportions de l'image */
+}
